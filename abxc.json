@@ -9,7 +9,7 @@
   "maintenanceEnabled": false,
   "maintenanceMessage": "Narra is temporarily unavailable while we complete maintenance. Please check again soon.",
   "title": "Narra 4.1.40 — account and support refresh",
-  "message": "Install 4.1.40 over your current production-signed Narra app to keep your library, downloads, and settings. This update refreshes Profile and Premium, adds in-app support conversations with reply notifications, and refines the TV experience.",
+  "message": "Install 4.1.40 over your current production-signed Narra app .",
   "apkUrl": "https://github.com/cybruGhost/LITLOOM/releases/download/v4.1.40/app-release.apk",
   "officialReleaseUrl": "https://github.com/cybruGhost/LITLOOM/releases/tag/v4.1.40",
   "downloadPageUrl": "https://thecub.netlify.app/narra",
@@ -20,7 +20,7 @@
     "Install over your current production-signed Narra app without uninstalling.",
     "Profile and Premium screens are clearer, with the current Polar payment route.",
     "Support conversations refresh while open and can notify you when a reply arrives.",
-    "Android TV account and interface refinements are included."
+    "profile settings fix."
   ],
   "notifications": {
     "enabled": true,

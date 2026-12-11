@@ -1,26 +1,25 @@
 {
   "app": "Narra",
   "packageName": "com.storyvault",
-  "versionName": "4.1.40",
-  "versionCode": 46,
+  "versionName": "4.1.41",
+  "versionCode": 47,
   "minSupportedVersionCode": 1,
-  "releaseDate": "2026-12-04",
+  "releaseDate": "2026-12-11",
   "mandatory": true,
   "maintenanceEnabled": false,
   "maintenanceMessage": "Narra is temporarily unavailable while we complete maintenance. Please check again soon.",
-  "title": "Narra 4.1.40 — account and support refresh",
-  "message": "Install 4.1.40 over your current production-signed Narra app .",
-  "apkUrl": "https://github.com/cybruGhost/LITLOOM/releases/download/v4.1.40/app-release.apk",
-  "officialReleaseUrl": "https://github.com/cybruGhost/LITLOOM/releases/tag/v4.1.40",
+  "title": "Narra 4.1.41 — anime source and subtitle update",
+  "message": "Install 4.1.41 over your current production-signed Narra app without uninstalling.",
+  "apkUrl": "https://github.com/cybruGhost/LITLOOM/releases/download/v4.1.41/app-release.apk",
+  "officialReleaseUrl": "https://github.com/cybruGhost/LITLOOM/releases/tag/v4.1.41",
   "downloadPageUrl": "https://thecub.netlify.app/narra",
   "apkFileName": "app-release.apk",
-  "sha256": "8C15018288EC5DFC8881AED7CE23A1A4EDE157345C2F7F2FD7094470B5639B21",
-  "sizeBytes": 22999799,
+  "sha256": "43F854700CC66CCD01C686AA2D42A7D32EF9BCEA0FCDF783A96F9DA417CEE507",
+  "sizeBytes": 23032567,
   "changelog": [
     "Install over your current production-signed Narra app without uninstalling.",
-    "Profile and Premium screens are clearer, with the current Polar payment route.",
-    "Support conversations refresh while open and can notify you when a reply arrives.",
-    "profile settings fix."
+    "Added ZokoAnime as another anime streaming source.",
+    "Improved Arabic subtitle discovery for original-audio and dubbed streams where compatible captions are available."
   ],
   "notifications": {
     "enabled": true,
@@ -29,11 +28,11 @@
     "items": [
       {
         "id": "premium_shop",
-        "title": "Enjoy Narra without ads",
-        "message": "Use your verified Narra email and review the product's final price and billing schedule before paying.",
-        "url": "https://buy.polar.sh/polar_cl_YjTmXwP38mTnkeTA7J2t4D9CZmL491RvA0ddz2k3s6Q",
+        "title": "Narra Premium via Chaime",
+        "message": "Use the same email as your Narra account. Premium is approved manually after payment.",
+        "url": "https://www.chaime.co.ke/forthalgorith/membership",
         "placement": "home_notice",
-        "cta_label": "See Premium",
+        "cta_label": "Open Chaime",
         "logo_url": "",
         "image": {
           "enabled": false,

@@ -1,23 +1,26 @@
 {
   "app": "Narra",
   "packageName": "com.storyvault",
-  "versionName": "4.1.42",
-  "versionCode": 48,
+  "versionName": "4.1.43",
+  "versionCode": 49,
   "minSupportedVersionCode": 1,
-  "releaseDate": "2026-12-12",
+  "releaseDate": "2026-12-20",
   "mandatory": true,
   "maintenanceEnabled": false,
-  "maintenanceMessage": "Narra is temporarily unavailable while we complete maintenance. Please check again soon.",
-  "title": "Narra 4.1.42",
-  "message": "Install 4.1.42 over your current production-signed Narra app without uninstalling.",
-  "apkUrl": "https://github.com/cybruGhost/LITLOOM/releases/download/v4.1.42/app-release.apk",
-  "officialReleaseUrl": "https://github.com/cybruGhost/LITLOOM/releases/tag/v4.1.42",
-  "downloadPageUrl": "https://thecub.netlify.app/narra",
+  "maintenanceMessage": "Narra is undergoing maintenance. Please check back shortly.",
+  "title": "Narra 4.1.43 — two-month Premium",
+  "message": "Narra Premium now uses its own Chaime membership page. Each confirmed membership payment adds two months; sign in and use your verified Narra email. Install over your current production-signed Narra app without uninstalling.",
+  "apkUrl": "https://github.com/cybruGhost/LITLOOM/releases/download/v4.1.43/app-release.apk",
+  "officialReleaseUrl": "https://github.com/cybruGhost/LITLOOM/releases/tag/v4.1.43",
+  "downloadPageUrl": "https://github.com/cybruGhost/LITLOOM/releases",
   "apkFileName": "app-release.apk",
-  "sha256": "18C8293F81E20B59DA7878A99A934D51DA513FD3037D9FC5D1EF0663B80727BD",
-  "sizeBytes": 21108501,
+  "sha256": "15D719E6026F38C5FE5BE5AF9BA38F93EC422C507A01C62D798166BF773E3833",
+  "sizeBytes": 21108773,
   "changelog": [
-    "Install over your current production-signed Narra app without uninstalling."
+    "Install over your current production-signed Narra app without uninstalling.",
+    "Narra Premium opens the Narra Chaime membership page with your signed-in account details.",
+    "Premium messaging now clearly describes the two-month membership.",
+    "Phone and TV screens use consistent Narra payment guidance."
   ],
   "notifications": {
     "enabled": true,
@@ -26,11 +29,11 @@
     "items": [
       {
         "id": "premium_shop",
-        "title": "Narra Premium via Chaime",
-        "message": "Use the same email as your Narra account. Premium is approved manually after payment.",
-        "url": "https://www.chaime.co.ke/forthalgorith/membership",
+        "title": "Narra Premium · 2 months",
+        "message": "Sign in, use your verified Narra email, and review the Chaime membership terms before paying.",
+        "url": "https://www.chaime.co.ke/narra/membership",
         "placement": "home_notice",
-        "cta_label": "Open Chaime",
+        "cta_label": "Explore Narra Premium",
         "logo_url": "",
         "image": {
           "enabled": false,
@@ -40,16 +43,16 @@
         "home_notification": true
       },
       {
-        "id": "cubetv_big_screen",
-        "title": "Movies on TV",
-        "message": "Movies and series on Android TV and Fire TV. Downloader code: 3085564.",
-        "url": "https://thecub.netlify.app/",
+        "id": "narra_big_screen",
+        "title": "Narra on the big screen",
+        "message": "Watch Narra anime on Android TV and Fire TV with your Narra account.",
+        "url": "https://github.com/cybruGhost/LITLOOM/releases",
         "placement": "anime_after_continue",
-        "cta_label": "Download CubeTV",
-        "logo_url": "https://thecub.netlify.app/svg/logo.png",
+        "cta_label": "Get Narra",
+        "logo_url": "",
         "image": {
-          "enabled": true,
-          "url": "https://raw.githubusercontent.com/nobrainghost/gheiem/main/Hd.jpg"
+          "enabled": false,
+          "url": ""
         },
         "system_notification": false,
         "home_notification": false
